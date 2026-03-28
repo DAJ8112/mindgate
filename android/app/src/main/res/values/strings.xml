@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MindGate</string>
+    <string name="accessibility_service_description">MindGate monitors which apps you open to help you use your phone intentionally. It does not read screen content or log keystrokes.</string>
+</resources>
